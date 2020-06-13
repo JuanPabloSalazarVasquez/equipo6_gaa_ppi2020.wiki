@@ -1,0 +1,1 @@
+![](https://j3c.co/out/jp/diagrama.jpeg)
