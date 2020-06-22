@@ -1,1 +1,1 @@
-El nuevo sistema tendrá la opción de organizar los proyectos, trabajos o tareas de forma explícita para así ayudar a realizar todo con tiempo, dando avisos al acercarse la fecha de entrega, y dando la opción de agregarle la nota asignada posteriormente.
+Es una aplicación para estudiantes que tienen que organizar sus tareas pendientes y sus fechas de entrega. Se llama Organized Diary y es un sitio web que permite organizar los proyectos, trabajos o tareas, así como recibir avisos programables
