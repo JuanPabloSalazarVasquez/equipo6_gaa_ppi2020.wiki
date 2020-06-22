@@ -1,1 +1,1 @@
-A los estudiantes les dificulta el desarrollo de las asignaciones academicas por falta de orden, pues son bastantes y cada una tiene una fecha limite diferente. Esto provoca que ocasionalmente se olvide realizar o incluso entregar algún trabajo.
+A los estudiantes se les dificulta el desarrollo de las asignaciones académicas por falta de orden, debido a que cada tarea tiene una fecha de entrega limite diferente y la organización de los plazos puede ser tedioso. Esto provoca que ocasionalmente se olvide realizar o incluso entregar algún trabajo.
