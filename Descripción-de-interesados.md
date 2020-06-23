@@ -1,12 +1,13 @@
 # Personas que usarán el sistema:
 
-* Estudiantes de cualquier nivel (Mayormente primaria en adelante)
+* Estudiantes de cualquier nivel (Mayormente secundaria en adelante)
+* Trabajadores
 
 # Personas interesadas en el sistema:
 
 * Padres de familia
 * Profesores
-* Trabajadores
+* Jefes
 
 # Entidades:
 
