@@ -1,1 +1,1 @@
-![Validación](https://j3c.co/out/jp/validacion_1.PNG)
+![Validación](https://j3c.co/out/jp/validacion.PNG)
