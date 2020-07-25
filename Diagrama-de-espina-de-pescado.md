@@ -1,1 +1,1 @@
-![](https://j3c.co/out/jp/diagrama.jpeg)
+![Diagrama de espina](https://j3c.co/out/jp/ppi/diagrama.jpeg)
