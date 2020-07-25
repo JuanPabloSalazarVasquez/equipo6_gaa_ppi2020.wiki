@@ -1,1 +1,1 @@
-![Tablero de visión](https://j3c.co/out/jp/tablero_de_vision.PNG)
+![Tablero de visión](https://j3c.co/out/jp/ppi/tablero_de_vision.PNG)
