@@ -20,7 +20,7 @@
 
 * Definir recordatorios
 ##
-4. Como estudiante desearía poder programar cada cuanto tiempo recibir recordatorios para así saber rápidamente qué tengo pendiente.
+4. Como profesor, desearía poder programar cada cuanto tiempo recibir recordatorios para así saber rápidamente qué tengo pendiente.
 
 * Programar cada cuanto tiempo quiere recibir un recordatorio
 
@@ -31,7 +31,5 @@
 * Debe de ingresar una tarea
 
 * Recibir recordatorios
-
-* Ingresar nota de la tarea ingresada
 
 * Ingresar recordatorio para las actividades fuera de la universidad
