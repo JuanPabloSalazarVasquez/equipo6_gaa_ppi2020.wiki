@@ -1,1 +1,1 @@
-![Mapa de historias de usuario](https://j3c.co/out/jp/ppi/mapa-de-historias.PNG)
+![Mapa de historias de usuario](https://j3c.co/out/jp/ppi/mapa_de_historias.PNG)
