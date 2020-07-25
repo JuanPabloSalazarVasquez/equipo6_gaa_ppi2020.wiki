@@ -18,7 +18,7 @@
 
 * Ingresar fecha
 
-* Ingresar desempeño (bueno, malo, etc.)
+* Definir recordatorios
 ##
 4. Como estudiante desearía poder programar cada cuanto tiempo recibir recordatorios para así saber rápidamente qué tengo pendiente.
 
