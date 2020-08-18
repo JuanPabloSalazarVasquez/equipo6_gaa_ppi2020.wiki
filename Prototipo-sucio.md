@@ -8,4 +8,6 @@
 
 ![Descripción](https://j3c.co/out/jp/ppi/prototipo_sucio/4.jpeg)
 
-![Recordatorio](https://j3c.co/out/jp/ppi/prototipo_sucio/5.jpeg)
+![def_Recordatorio](https://j3c.co/out/jp/ppi/prototipo_sucio/5.jpeg)
+
+![Recordatorio](https://j3c.co/out/jp/ppi/prototipo_sucio/7.jpeg)
