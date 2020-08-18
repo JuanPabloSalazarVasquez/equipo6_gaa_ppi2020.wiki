@@ -1,1 +1,1 @@
-![Cuadro de objetos](https://j3c.co/out/jp/ppi/OOUX.PNG)
+![Cuadro de objetos](https://j3c.co/out/jp/ppi/OOUX2.PNG)
