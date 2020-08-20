@@ -1,6 +1,6 @@
 # Organized Diary.
 
-Es un proyecto para estudiantes que les permitirá organizar la información de las actividades y tareas pendientes. Se llama Organized Diary, y  beneficiará que beneficiará a los estudiantes.
+Es un proyecto para estudiantes que les permitirá organizar la información de las actividades y tareas pendientes. Se llama Organized Diary, y  beneficiará a cualquiera que use la aplicación.
 
 A diferencia de aplicaciones como Edmodo, nuestro proyecto permitirá a los propios estudiantes organizar sus actividades de modo que puedan tener su tiempo controlado. Así mismo nos diferenciamos de aplicaciones como Focus To-Do porque la nuestra se valdrá de un calendario para mostrar mas rápida y eficientemente lo que se tiene pendiente.
 
