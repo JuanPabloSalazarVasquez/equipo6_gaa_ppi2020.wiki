@@ -1,0 +1,3 @@
+![Entidad Relación](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/entidad_relacion.PNG)
+# 
+![Modelo Relacional](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/modelo_relacional.PNG)
