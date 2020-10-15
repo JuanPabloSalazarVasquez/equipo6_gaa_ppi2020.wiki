@@ -18,8 +18,8 @@
 * Instituciones educativas: Interesadas en que los estudiantes mejoren su rendimiento.
 
 # Descripción de interesados:
-![Descripción 1](https://j3c.co/out/jp/ppi/1.PNG)
+![Descripción 1](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Interesados/1.PNG)
 
-![Descripción 2](https://j3c.co/out/jp/ppi/2.PNG)
+![Descripción 2](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Interesados/2.PNG)
 
-![Descripción 3](https://j3c.co/out/jp/ppi/3.PNG)
+![Descripción 3](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Interesados/3.PNG)
