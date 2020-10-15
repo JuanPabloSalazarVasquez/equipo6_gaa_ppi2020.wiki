@@ -1,1 +1,1 @@
-![Tablero de visión](https://j3c.co/out/jp/ppi/tablero_de_vision.PNG)
+![Tablero de visión](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Tablero%20de%20vision.docx)
