@@ -1,1 +1,1 @@
-![Diagrama de espina](https://j3c.co/out/jp/ppi/diagrama.jpeg)
+![Diagrama de espina](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Diagrama.jpeg)
