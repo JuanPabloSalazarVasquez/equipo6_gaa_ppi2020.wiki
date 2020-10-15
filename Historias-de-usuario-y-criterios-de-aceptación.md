@@ -1,3 +1,3 @@
-![Historia 1](https://j3c.co/out/jp/ppi/historia_1.PNG)
-![Historia 2](https://j3c.co/out/jp/ppi/historia_2.PNG)
-![Historia 3](https://j3c.co/out/jp/ppi/historia_3.PNG)
+![Historia 1](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Historias%20de%20usuario/historias_1.PNG)
+![Historia 2](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Historias%20de%20usuario/historias_2.PNG)
+![Historia 3](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Historias%20de%20usuario/historias_3.PNG)
