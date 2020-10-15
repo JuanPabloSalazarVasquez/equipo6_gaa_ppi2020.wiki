@@ -1,1 +1,1 @@
-![Mapa de historias de usuario](https://j3c.co/out/jp/ppi/mapa_historias.PNG)
+![Mapa de historias de usuario](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Historias%20de%20usuario/mapa_de_historias.PNG)
