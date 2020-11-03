@@ -1,3 +1,5 @@
-![Backend 1](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Backend/backend_1.PNG)
+![Usuario](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Backend/usuario.PNG)
 
-![Backend 2](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Backend/backend_2.PNG)
+![Tarea](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Backend/tarea.PNG)
+
+![Tipo_usuario](https://github.com/JuanPabloSalazarVasquez/equipo6_gaa_ppi2020/blob/master/Documentos/Backend/tipo_usuario.PNG)
